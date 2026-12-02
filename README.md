@@ -1,2 +1,2 @@
 # aurelialh.github.io
-Personal website of Aurelia Le Hegaret! 
+Personal website <3
